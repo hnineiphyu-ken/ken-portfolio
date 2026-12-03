@@ -16,7 +16,7 @@
     <!-- font icons -->
     <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
     <!-- Bootstrap + Meyawo main styles -->
-	<link rel="stylesheet" href="assets/css/ken.css?v=20261203-bento">
+	<link rel="stylesheet" href="assets/css/ken.css?v=20261203-card-email">
 	<link rel="stylesheet" href="assets/css/meyawo.css">
     <link rel="stylesheet" href="assets/css/portfolio-motion.css?v=20260909-name-assembly">
 </head>
@@ -99,14 +99,27 @@
         <!-- container -->
         <div class="container">
             <div class="about about-bento">
-                <aside class="about-identity profile-portrait" aria-label="Developer Profile">
+                <aside class="about-identity" aria-label="Developer Profile">
                     <div class="identity-stage">
                         <span class="identity-badge">
                             <span class="identity-badge-dot" aria-hidden="true"></span>
                             Senior Web Developer
                         </span>
                         <div class="identity-figure">
-                            <img src="assets/imgs/ken-nebula-3d-avatar.png" width="800" height="800" decoding="async" class="identity-img" alt="Hnin Ei Phyu (Ken Nebula)">
+                            <div class="identity-cutout">
+                                <svg class="flow-outline-svg" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+                                    <defs>
+                                        <filter id="flow-outline-aura" x="-4%" y="-4%" width="108%" height="108%">
+                                            <feGaussianBlur stdDeviation="2.5"></feGaussianBlur>
+                                        </filter>
+                                        <path id="portrait-silhouette" pathLength="100" d="M 254,798 Q 256,785 247.5,781.5 Q 239,778 234,773.5 Q 229,769 219.5,752 Q 210,735 196.5,692 Q 183,649 178,626 Q 173,603 169,557.5 Q 165,512 169,489.5 Q 173,467 181,460 Q 189,453 188.5,442.5 Q 188,432 178,432.5 Q 168,433 174,430.5 Q 180,428 185.5,422.5 Q 191,417 206.5,389 Q 222,361 224,348 Q 226,335 220,319 Q 214,303 221,284 Q 228,265 228.5,247.5 Q 229,230 241,190.5 Q 253,151 261.5,135.5 Q 270,120 284.5,102 Q 299,84 310,75.5 Q 321,67 343,58.5 Q 365,50 376.5,50 Q 388,50 395.5,52.5 Q 403,55 421,54 Q 439,53 457.5,60.5 Q 476,68 487,77 Q 498,86 507.5,99.5 Q 517,113 529,142.5 Q 541,172 545.5,198.5 Q 550,225 550.5,246.5 Q 551,268 556.5,281 Q 562,294 561.5,309 Q 561,324 552,339 Q 543,354 543,359.5 Q 543,365 554.5,394 Q 566,423 577,432.5 Q 588,442 581,441 Q 574,440 575,444.5 Q 576,449 573.5,446.5 Q 571,444 570.5,448 Q 570,452 576,458.5 Q 582,465 591,490 Q 600,515 606,541.5 Q 612,568 615.5,573 Q 619,578 619,585 Q 619,592 621.5,599 Q 624,606 628,609.5 Q 632,613 630.5,616.5 Q 629,620 632,622.5 Q 635,625 633.5,628.5 Q 632,632 638,655 Q 644,678 643,699.5 Q 642,721 636.5,735 Q 631,749 625,753.5 Q 619,758 608,760 Q 597,762 570.5,758.5 Q 544,755 543.5,766.5 Q 543,778 545,787.5 L 547,797 Z"></path>
+                                    </defs>
+                                    <use href="#portrait-silhouette" class="flow-outline-base"></use>
+                                    <use href="#portrait-silhouette" class="flow-outline-glow" filter="url(#flow-outline-aura)"></use>
+                                    <use href="#portrait-silhouette" class="flow-outline-core"></use>
+                                </svg>
+                                <img src="assets/imgs/ken-nebula-3d-avatar.png" width="800" height="800" decoding="async" class="identity-img" alt="Hnin Ei Phyu (Ken Nebula)">
+                            </div>
                         </div>
                     </div>
                     <div class="identity-body">
@@ -118,6 +131,10 @@
                                 <span>Min Shin Saw Co., Ltd. (Team Lead)</span>
                             </li>
                             <li>
+                                <svg class="identity-spec-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                <span>Laravel, PHP, MySQL &amp; REST APIs</span>
+                            </li>
+                            <li>
                                 <svg class="identity-spec-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path></svg>
                                 <span>B.C.Sc., UCS Magway</span>
                             </li>
@@ -125,11 +142,11 @@
                                 <svg class="identity-spec-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                                 <span>South Dagon, Yangon</span>
                             </li>
+                            <li>
+                                <svg class="identity-spec-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                                <a class="identity-spec-link" href="mailto:hnineiphyu.se@gmail.com">hnineiphyu.se@gmail.com</a>
+                            </li>
                         </ul>
-                        <div class="identity-actions">
-                            <a href="assets/file/HninEiPhyu_CV_Resume_082026.pdf" class="identity-btn identity-btn--primary" target="_blank" rel="noopener">Download CV</a>
-                            <a href="https://github.com/hnineiphyu-ken" class="identity-btn identity-btn--ghost" target="_blank" rel="noopener">GitHub</a>
-                        </div>
                     </div>
                 </aside>
 
@@ -650,7 +667,7 @@
 	<script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
 
     <!-- Meyawo js -->
-    <script src="assets/js/meyawo.js?v=20261203-bento"></script>
+    <script src="assets/js/meyawo.js?v=20261203-flow-outline"></script>
 
     <script src="assets/js/portfolio-motion.js?v=20260909-name-assembly"></script>
 </body>
