@@ -11,6 +11,7 @@
     <meta property="og:description" content="Portfolio of HninEi Phyu, also known as Ken Nebula – Senior Web Developer specializing in Laravel, PHP, MySQL and RESTful APIs." />
     <meta property="og:url" content="https://kennebula.vercel.app/" />
     <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://kennebula.vercel.app/">
     <!-- favicon -->
     <link rel="icon" type="image/x-icon" href="assets/imgs/favicon.png">
     <!-- font icons -->
@@ -18,15 +19,15 @@
     <!-- Bootstrap + Meyawo main styles -->
 	<link rel="stylesheet" href="assets/css/ken.css?v=20261203-websites-grid">
 	<link rel="stylesheet" href="assets/css/meyawo.css">
-    <link rel="stylesheet" href="assets/css/portfolio-motion.css?v=20260909-name-assembly">
+    <link rel="stylesheet" href="assets/css/portfolio-motion.css?v=20261203-tools-grid">
 </head>
 <body class="portfolio-refresh" data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
 
     <!-- Page Navbar -->
-    <nav class="custom-navbar" data-spy="affix" data-offset-top="20">
+    <nav class="custom-navbar" data-spy="affix" data-offset-top="20" aria-label="Primary">
         <div class="container">
             <a class="logo" href="#">HninEi Phyu</a>         
-            <ul class="nav">
+            <ul id="primary-nav-menu" class="nav">
                 <li class="item">
                     <a class="link" href="#home">Home</a>
                 </li>
@@ -43,17 +44,14 @@
                     <a class="link" href="#skills">Skills</a>
                 </li>
                 <li class="item">
-                    <a class="link" href="#blog">Blog</a>
+                    <a class="link" href="#tools">Tools</a>
                 </li>
-                <!-- <li class="item">
-                    <a class="link" href="#contact">Contact</a>
-                </li> -->
             </ul>
-            <a href="javascript:void(0)" id="nav-toggle" class="hamburger hamburger--elastic">
-                <div class="hamburger-box">
-                  <div class="hamburger-inner"></div>
-                </div>
-            </a>
+            <button type="button" id="nav-toggle" class="hamburger hamburger--elastic" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav-menu">
+                <span class="hamburger-box">
+                  <span class="hamburger-inner"></span>
+                </span>
+            </button>
         </div>          
     </nav><!-- End of Page Navbar -->
 
@@ -152,7 +150,7 @@
 
                 <div class="about-bento-main">
                     <div class="bento-card bento-bio-card">
-                        <p class="section-subtitle">Who Am I ?</p>
+                        <p class="section-subtitle">Who Am I?</p>
                         <h2 class="section-title">About Me</h2>
                         <p class="bento-lead">Architecting scalable business applications, RESTful APIs, and leading full-stack delivery from schema design to production.</p>
                         <p class="bento-copy">
@@ -212,86 +210,166 @@
         <div class="container">
             <p class="section-subtitle text-center">My Career</p>
             <h2 class="section-title text-center mb-5">Work Experience</h2>
-            <article class="mb-4">
-                <h4>Senior Web Developer</h4>
-                <p><strong>Min Shin Saw Co., Ltd.</strong> | Feb 2025 - Present</p>
-                <p>Manage a team of eight and deliver internal projects and products. Design databases, websites, web applications, admin panels and mobile application interfaces. Lead client meetings, project training, task and timeline planning, and deployment to VPS, cPanel and Plesk.</p>
-            </article>
-            <article class="mb-4">
-                <h4>Senior Web Developer</h4>
-                <p><strong>KBZ Bank</strong> | Sep 2024 - Feb 2025</p>
-                <p>Managed internal and remote projects, designed database structures, maintained HR systems and developed new versions. Traced SQL queries and resolved technical issues.</p>
-            </article>
-            <article class="mb-4">
-                <h4>Senior Web Developer</h4>
-                <p><strong>GMO-Z.com ACE Co., Ltd.</strong> | Jun 2023 - Sep 2024</p>
-                <p>Managed teams and internal and remote projects. Developed websites and web applications, designed databases, joined client meetings and training, and deployed applications to VPS, cPanel and Plesk.</p>
-            </article>
-            <article class="mb-4">
-                <h4>Senior Web Developer</h4>
-                <p><strong>Host Myanmar</strong> | Jul 2022 - Jun 2023</p>
-                <p>Managed projects and a team of seven, guided structured coding practices, communicated client requirements and maintained Singapore projects.</p>
-            </article>
-            <article class="mb-4">
-                <h4>Web Developer</h4>
-                <p><strong>MMIT Innovation Co., Ltd.</strong> | Feb 2022 - Jul 2022</p>
-                <p>Designed and implemented databases, APIs and server-side applications while prioritizing tasks and delivering work within tight deadlines.</p>
-            </article>
-            <article class="mb-4">
-                <h4>Mentor and Junior Web Developer</h4>
-                <p><strong>Myanmar IT Consulting</strong> | Feb 2020 - Feb 2021</p>
-                <p>Mentored several bootcamp batches, guided beginner developers and contributed to in-house projects.</p>
-            </article>
+            <div class="exp-timeline">
+                <article class="mb-4">
+                    <div class="exp-head">
+                        <h4>Senior Web Developer &mdash; Team Lead</h4>
+                        <span class="exp-meta">Min Shin Saw Co., Ltd. | Feb 2025 - Present</span>
+                    </div>
+                    <p>Manage a team of eight and deliver internal projects and products. Design databases, websites, web applications, admin panels and mobile application interfaces. Lead client meetings, project training, task and timeline planning, and deployment to VPS, cPanel and Plesk.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Team Lead (8)</span>
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">VPS / cPanel / Plesk</span>
+                    </div>
+                </article>
+                <article class="mb-4">
+                    <div class="exp-head">
+                        <h4>Senior Web Developer &mdash; Banking &amp; HR Systems</h4>
+                        <span class="exp-meta">KBZ Bank | Sep 2024 - Feb 2025</span>
+                    </div>
+                    <p>Managed internal and remote projects, designed database structures, maintained HR systems and developed new versions. Traced SQL queries and resolved technical issues.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">HR Systems</span>
+                        <span class="bento-tag">SQL Optimization</span>
+                        <span class="bento-tag">Database Design</span>
+                    </div>
+                </article>
+                <article class="mb-4">
+                    <div class="exp-head">
+                        <h4>Senior Web Developer &mdash; Full-Stack Delivery</h4>
+                        <span class="exp-meta">GMO-Z.com ACE Co., Ltd. | Jun 2023 - Sep 2024</span>
+                    </div>
+                    <p>Managed teams and internal and remote projects. Developed websites and web applications, designed databases, joined client meetings and training, and deployed applications to VPS, cPanel and Plesk.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Team Management</span>
+                        <span class="bento-tag">Web Apps</span>
+                        <span class="bento-tag">VPS / cPanel / Plesk</span>
+                    </div>
+                </article>
+                <article class="mb-4">
+                    <div class="exp-head">
+                        <h4>Senior Web Developer &mdash; Client &amp; SG Projects</h4>
+                        <span class="exp-meta">Host Myanmar | Jul 2022 - Jun 2023</span>
+                    </div>
+                    <p>Managed projects and a team of seven, guided structured coding practices, communicated client requirements and maintained Singapore projects.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Team Lead (7)</span>
+                        <span class="bento-tag">Code Standards</span>
+                        <span class="bento-tag">Singapore Projects</span>
+                    </div>
+                </article>
+                <article class="mb-4">
+                    <div class="exp-head">
+                        <h4>Web Developer</h4>
+                        <span class="exp-meta">MMIT Innovation Co., Ltd. | Feb 2022 - Jul 2022</span>
+                    </div>
+                    <p>Designed and implemented databases, APIs and server-side applications while prioritizing tasks and delivering work within tight deadlines.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">RESTful APIs</span>
+                        <span class="bento-tag">Database Design</span>
+                        <span class="bento-tag">Backend</span>
+                    </div>
+                </article>
+                <article class="mb-4">
+                    <div class="exp-head">
+                        <h4>Mentor and Junior Web Developer</h4>
+                        <span class="exp-meta">Myanmar IT Consulting | Feb 2020 - Feb 2021</span>
+                    </div>
+                    <p>Mentored several bootcamp batches, guided beginner developers and contributed to in-house projects.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Mentorship</span>
+                        <span class="bento-tag">PHP Bootcamp</span>
+                        <span class="bento-tag">In-House Projects</span>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
 
     <!-- projects section -->
     <section class="section" id="projects">
         <div class="container text-center">
-            <p class="section-subtitle">What I Did ?</p>
-            <h6 class="section-title mb-6">Projects</h6>
+            <p class="section-subtitle">What I Built?</p>
+            <h2 class="section-title mb-5">Projects</h2>
             <div class="row text-left mb-5">
                 <article class="col-md-6 mb-4">
                     <h4>EDU Plus - Student Management System</h4>
                     <p><strong>Lead Full Stack Developer</strong></p>
                     <p>Led database and API design, with enrollment, attendance, courses, batches, fees, examinations and reporting. Built responsive admin, teacher, student and parent portals, integrated chat and notifications, and optimized queries.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, PHP, MySQL, RESTful APIs, Vue.js, Bootstrap, Git</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">PHP</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">RESTful APIs</span>
+                        <span class="bento-tag">Vue.js</span>
+                        <span class="bento-tag">Bootstrap</span>
+                    </div>
                 </article>
                 <article class="col-md-6 mb-4">
                     <h4>HR Management System</h4>
                     <p><strong>Senior Full Stack Developer</strong></p>
                     <p>Developed employee, attendance, leave, payroll and performance modules, secure authentication and role permissions, and reporting dashboards. Enhanced modules and resolved production issues.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, PHP, MySQL, jQuery, Bootstrap</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">PHP</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">jQuery</span>
+                        <span class="bento-tag">Bootstrap</span>
+                    </div>
                 </article>
                 <article class="col-md-6 mb-4">
                     <h4>Accounting Management System</h4>
                     <p><strong>Backend Developer</strong></p>
                     <p>Built printing-operation accounting workflows for invoices, payments, expenses and transactions, financial reports and summaries, and optimized SQL reporting queries.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, MySQL</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">SQL Reporting</span>
+                    </div>
                 </article>
                 <article class="col-md-6 mb-4">
                     <h4>Career Network International - CV Generator</h4>
                     <p><strong>Full Stack Developer</strong></p>
                     <p>Built customizable resume templates with PDF export, profile and document management, dynamic document generation, Tawk.to chat and candidate mailing.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, MySQL, PDF Generation</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">PDF Generation</span>
+                        <span class="bento-tag">Tawk.to</span>
+                    </div>
                 </article>
                 <article class="col-md-6 mb-4">
                     <h4>Ecommerce Platform</h4>
                     <p><strong>Full Stack Developer</strong></p>
                     <p>Built a CMS, product, category, brand and content management, shopping cart, checkout and order workflows. Integrated Dinger, KBZPay, Wave Pay, AYA Pay, MPU and Visa, plus township and shipping-zone delivery fees.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, RESTful APIs, MySQL, Bootstrap</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">RESTful APIs</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">Payment Gateways</span>
+                    </div>
                 </article>
                 <article class="col-md-6 mb-4">
                     <h4>Warehouse Management System</h4>
                     <p><strong>Full Stack Developer</strong></p>
                     <p>Developed purchase and sales orders, stock transfers and returns, stock adjustments, inventory tracking, management dashboards and analytical reports.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, MySQL, Bootstrap</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">Bootstrap</span>
+                    </div>
                 </article>
                 <article class="col-md-6 mb-4">
                     <h4>Learning Management System (LMS)</h4>
                     <p><strong>Full Stack Developer</strong></p>
                     <p>Built course management, online learning, registration and enrollment, attendance, grading, examinations and reporting dashboards.</p>
-                    <p class="small"><strong>Technologies:</strong> Laravel, MySQL, RESTful APIs</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">RESTful APIs</span>
+                    </div>
                 </article>
             </div>
             <h3 class="mb-3">Live Websites &amp; Web Platforms</h3>
@@ -374,22 +452,69 @@
         <div class="container text-center">
             <p class="section-subtitle">My Technical Toolkit</p>
             <h2 class="section-title mb-5">Technical Skills</h2>
-            <div class="row text-left">
-                <div class="col-md-6 mb-4">
-                    <h4>Core Skills</h4>
-                    <p>HTML5, CSS3, Bootstrap 4/5, JavaScript, jQuery, PHP, Laravel, MySQL, SQL, RDBMS, RESTful APIs and Git.</p>
+            <div class="skills-bento-grid">
+                <div class="skill-group-card">
+                    <h4>Core Stack</h4>
+                    <div class="bento-tags">
+                        <span class="bento-tag">HTML5</span>
+                        <span class="bento-tag">CSS3</span>
+                        <span class="bento-tag">Bootstrap 4/5</span>
+                        <span class="bento-tag">JavaScript</span>
+                        <span class="bento-tag">jQuery</span>
+                        <span class="bento-tag">PHP</span>
+                        <span class="bento-tag">Laravel</span>
+                        <span class="bento-tag">MySQL</span>
+                        <span class="bento-tag">SQL</span>
+                        <span class="bento-tag">RDBMS</span>
+                        <span class="bento-tag">RESTful APIs</span>
+                        <span class="bento-tag">Git</span>
+                    </div>
                 </div>
-                <div class="col-md-6 mb-4">
-                    <h4>Experience With</h4>
-                    <p>Vue.js, React, Filament, Node.js, Express.js, C#, Java, J2EE, CodeIgniter, WordPress, MongoDB, Microsoft Office, GitLab and Bitbucket.</p>
+                <div class="skill-group-card">
+                    <h4>Frameworks &amp; Languages</h4>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Vue.js</span>
+                        <span class="bento-tag">React</span>
+                        <span class="bento-tag">Filament</span>
+                        <span class="bento-tag">Node.js</span>
+                        <span class="bento-tag">Express.js</span>
+                        <span class="bento-tag">C#</span>
+                        <span class="bento-tag">Java</span>
+                        <span class="bento-tag">J2EE</span>
+                        <span class="bento-tag">CodeIgniter</span>
+                        <span class="bento-tag">WordPress</span>
+                        <span class="bento-tag">MongoDB</span>
+                        <span class="bento-tag">GitLab</span>
+                        <span class="bento-tag">Bitbucket</span>
+                    </div>
                 </div>
-                <div class="col-md-6 mb-4">
+                <div class="skill-group-card">
                     <h4>Third-Party Integrations</h4>
-                    <p>Dinger, KBZPay, AYA Pay, Wave Pay, MPU, Visa, Firebase, Supabase, Pusher, WebSockets, SMS Poh, SMTP and Tawk.to Chat.</p>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Dinger</span>
+                        <span class="bento-tag">KBZPay</span>
+                        <span class="bento-tag">AYA Pay</span>
+                        <span class="bento-tag">Wave Pay</span>
+                        <span class="bento-tag">MPU</span>
+                        <span class="bento-tag">Visa</span>
+                        <span class="bento-tag">Firebase</span>
+                        <span class="bento-tag">Supabase</span>
+                        <span class="bento-tag">Pusher</span>
+                        <span class="bento-tag">WebSockets</span>
+                        <span class="bento-tag">SMS Poh</span>
+                        <span class="bento-tag">SMTP</span>
+                        <span class="bento-tag">Tawk.to Chat</span>
+                    </div>
                 </div>
-                <div class="col-md-6 mb-4">
-                    <h4>Design Tools</h4>
-                    <p>Figma and Canva.</p>
+                <div class="skill-group-card">
+                    <h4>Design &amp; Workflow</h4>
+                    <div class="bento-tags">
+                        <span class="bento-tag">Figma</span>
+                        <span class="bento-tag">Canva</span>
+                        <span class="bento-tag">UI/UX Essentials</span>
+                        <span class="bento-tag">Microsoft Office</span>
+                        <span class="bento-tag">Client Training</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -397,19 +522,65 @@
     <section class="section" id="soft_skills">
         <div class="container text-center">
             <h2 class="section-title mb-4">Soft Skills</h2>
-            <p>Problem Solving &bull; Communication &bull; Teamwork &bull; Collaboration &bull; Leadership &bull; Task Management &bull; Logical Thinking &bull; Responsibility &bull; Adaptability &bull; Self-Motivation &bull; Continuous Learning</p>
+            <div class="soft-skills-list">
+                <span class="soft-skill-chip">Problem Solving</span>
+                <span class="soft-skill-chip">Communication</span>
+                <span class="soft-skill-chip">Teamwork</span>
+                <span class="soft-skill-chip">Collaboration</span>
+                <span class="soft-skill-chip">Leadership</span>
+                <span class="soft-skill-chip">Task Management</span>
+                <span class="soft-skill-chip">Logical Thinking</span>
+                <span class="soft-skill-chip">Responsibility</span>
+                <span class="soft-skill-chip">Adaptability</span>
+                <span class="soft-skill-chip">Self-Motivation</span>
+                <span class="soft-skill-chip">Continuous Learning</span>
+            </div>
         </div>
     </section>
     <section class="section" id="education">
         <div class="container">
             <h2 class="section-title text-center mb-5">Education &amp; Certifications</h2>
-            <div class="mb-4"><h4>UI/UX Essentials</h4><p>MMProject | 2024</p></div>
-            <div class="mb-4"><h4>Bachelor of Computer Science (B.C.Sc.)</h4><p>University of Computer Studies, Magway | 2015 - 2019</p></div>
-            <div class="mb-4"><h4>PHP Web Developer Bootcamp</h4><p>Myanmar IT Consulting | 2019</p></div>
-            <div class="mb-4"><h4>ACM ICPC Regional Programming Contest (Java)</h4><p>Certificate of Achievement, University of Computer Studies, Yangon | 2018</p></div>
-            <div class="mb-4"><h4>High School Graduate</h4><p>Basic Education High School, Salin, Magway, Myanmar | 2003 - 2014</p></div>
+            <div class="edu-card mb-3">
+                <div>
+                    <h4>UI/UX Essentials</h4>
+                    <p>MMProject</p>
+                </div>
+                <span class="edu-date-pill">2024</span>
+            </div>
+            <div class="edu-card mb-3">
+                <div>
+                    <h4>PHP Web Developer Bootcamp</h4>
+                    <p>Myanmar IT Consulting</p>
+                </div>
+                <span class="edu-date-pill">2019</span>
+            </div>
+            <div class="edu-card mb-3">
+                <div>
+                    <h4>Bachelor of Computer Science (B.C.Sc.)</h4>
+                    <p>University of Computer Studies, Magway</p>
+                </div>
+                <span class="edu-date-pill">2015 &ndash; 2019</span>
+            </div>
+            <div class="edu-card mb-3">
+                <div>
+                    <h4>ACM ICPC Regional Programming Contest (Java)</h4>
+                    <p>Certificate of Achievement &middot; University of Computer Studies, Yangon</p>
+                </div>
+                <span class="edu-date-pill">2018</span>
+            </div>
+            <div class="edu-card mb-4">
+                <div>
+                    <h4>High School Graduate</h4>
+                    <p>Basic Education High School, Salin, Magway, Myanmar</p>
+                </div>
+                <span class="edu-date-pill">2003 &ndash; 2014</span>
+            </div>
             <h3 class="mt-5 mb-3">Languages</h3>
-            <p>Myanmar (Burmese): Native &bull; English: Intermediate &bull; Japanese: Beginner</p>
+            <div class="edu-lang-strip">
+                <span class="bento-tag">Myanmar (Burmese): Native</span>
+                <span class="bento-tag">English: Intermediate</span>
+                <span class="bento-tag">Japanese: Beginner</span>
+            </div>
         </div>
     </section>
 
@@ -537,79 +708,66 @@
     </section>  -->
     <!-- end of testimonial section -->
     
-    <!-- blog section -->
-    <section class="section" id="blog">
+    <!-- tools & creations section -->
+    <section class="section" id="tools">
         <div class="container text-center">
-            <p class="section-subtitle">Recent Posts?</p>
-            <h6 class="section-title mb-6">Blog & Creations</h6> 
-            <!-- profile svg generator -->
-            <div class="blog-card">
-                <div class="blog-card-header">
-                    <img src="assets/imgs/Ken-Nebula-laptop-static.png"
-                        class="blog-card-img"
-                        alt="Profile SVG Generator">
-                </div>
-                <div class="blog-card-body">
-                    <h5 class="blog-card-title">Create your custom Profile SVG.</h5>
-                    <p class="blog-card-caption">
-                        <a href="#">By: Ken Nebula</a>
-                    </p>
-                    <p>Generate a personalized profile SVG with your name, role, and preferred template. Download it as SVG, PNG, or GIF.</p>
-                    <a href="/laptop-svg" class="blog-card-link" target="_blank">Try the generator <i class="ti-angle-double-right"></i></a>
-                </div>
-            </div>
+            <p class="section-subtitle">Interactive Projects</p>
+            <h2 class="section-title mb-5">Tools &amp; Creations</h2>
+            <div class="tools-grid">
+                <article class="tool-card">
+                    <div class="tool-card-media">
+                        <img src="assets/imgs/Ken-Nebula-laptop-static.png" class="tool-card-img tool-card-img--contain" alt="Profile SVG Generator">
+                    </div>
+                    <div class="tool-card-body">
+                        <span class="tool-card-eyebrow">Web Utility &middot; Ken Nebula</span>
+                        <h4 class="tool-card-title">Profile SVG Generator</h4>
+                        <p>Generate a personalized developer profile SVG with your name, role, and preferred theme, then export cleanly as SVG, PNG, or GIF.</p>
+                        <div class="bento-tags">
+                            <span class="bento-tag">SVG</span>
+                            <span class="bento-tag">Canvas</span>
+                            <span class="bento-tag">Export</span>
+                        </div>
+                        <a href="/laptop-svg" class="tool-card-link" target="_blank" rel="noopener">Try the generator <i class="ti-angle-double-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
 
-            <!-- md reader -->
-            <div class="blog-card">
-                <div class="blog-card-header">
-                    <img src="assets/imgs/md-reader-preview.png" class="blog-card-img" alt="MD Reader">
-                </div>
-                <div class="blog-card-body">
-                    <h5 class="blog-card-title">Read Markdown files in your browser.</h5>
-                    <p class="blog-card-caption">
-                        <a href="#">By: C&amp;H</a>
-                    </p>
-                    <p>Open folders or individual Markdown files, browse them in a sidebar, and read them in a clean, responsive layout.</p>
-                    <a href="/md-reader" class="blog-card-link" target="_blank">Try MD Reader <i class="ti-angle-double-right"></i></a>
-                </div>
-            </div>
+                <article class="tool-card">
+                    <div class="tool-card-media">
+                        <img src="assets/imgs/md-reader-preview.png" class="tool-card-img" alt="Markdown Reader">
+                    </div>
+                    <div class="tool-card-body">
+                        <span class="tool-card-eyebrow">Browser App &middot; C&amp;H</span>
+                        <h4 class="tool-card-title">Markdown Reader</h4>
+                        <p>Open local folders or individual Markdown files directly in your browser, browse in a clean sidebar tree, and read comfortably.</p>
+                        <div class="bento-tags">
+                            <span class="bento-tag">JavaScript</span>
+                            <span class="bento-tag">Markdown</span>
+                            <span class="bento-tag">Responsive</span>
+                        </div>
+                        <a href="/md-reader" class="tool-card-link" target="_blank" rel="noopener">Try MD Reader <i class="ti-angle-double-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
 
-            <!-- github deploy to server -->
-            <div class="blog-card">
-                <div class="blog-card-header">
-                    <img src="assets/imgs/blogs/github-deploy-to-server.png" class="blog-card-img" alt="github-deploy-to-server">
-                </div>
-                <div class="blog-card-body">
-                    <h5 class="blog-card-title">How to deploy your portfolio website on github.io.</h6>
-                    <p class="blog-card-caption">
-                        <a href="#">By: Ken Nebula</a>
-                        <a href="#"><i class="ti-heart text-danger"></i> 234</a>
-                        <a href="#"><i class="ti-comment"></i> 123</a>
-                    </p>
-                    <p>This is step by step explaination to deploy portfolio website on github server in Linked.</p>
-                    <a href="https://www.linkedin.com/posts/hnineiphyu-kennebula_how-to-publish-your-portfolio-on-github-junior-activity-7111967699060084736-kuRb?utm_source=share&utm_medium=member_android" target="_blank" class="blog-card-link">Read more <i class="ti-angle-double-right"></i></a>
-                </div>
-            </div>
-
-            <!-- basic html -->
-            <div class="blog-card">
-                <div class="blog-card-header">
-                    <img src="assets/imgs/blogs/html-elements.png" class="blog-card-img" alt="html-elements">
-                </div>
-                <div class="blog-card-body">
-                    <h5 class="blog-card-title">Basic elements of HTML.</h6>
-                    <p class="blog-card-caption">
-                        <a href="#">By: Ken Nebula</a>
-                        <a href="#"><i class="ti-heart text-danger"></i> 456</a>
-                        <a href="#"><i class="ti-comment"></i> 264</a>
-                    </p>
-                    <p>This blog is shown with basic HTML elements.</p>
-                    <a href="https://www.linkedin.com/posts/hnineiphyu-kennebula_spec-zoneru-activity-7053748308413988864-YWGa?utm_source=share&utm_medium=member_android" target="_blank" class="blog-card-link">Read more <i class="ti-angle-double-right"></i></a>
-                </div>
+                <article class="tool-card">
+                    <div class="tool-card-media">
+                        <img src="assets/imgs/projects/ken-japanese.png" class="tool-card-img" alt="Ken Japanese Learning Portal">
+                    </div>
+                    <div class="tool-card-body">
+                        <span class="tool-card-eyebrow">Learning Portal &middot; Ken Nebula</span>
+                        <h4 class="tool-card-title">Ken Japanese Learning</h4>
+                        <p>Interactive JLPT N5 &amp; N4 Minna no Nihongo portal featuring 50 lessons, furigana ruby text, vocabulary drills, and native audio.</p>
+                        <div class="bento-tags">
+                            <span class="bento-tag">JLPT N5 / N4</span>
+                            <span class="bento-tag">Furigana</span>
+                            <span class="bento-tag">Audio Drills</span>
+                        </div>
+                        <a href="https://ken-japanese-learning.vercel.app/" class="tool-card-link" target="_blank" rel="noopener">Explore Portal <i class="ti-angle-double-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
-    <!-- end of blog section -->
+    <!-- end of tools & creations section -->
 
     <!-- contact section -->
     <!-- <section class="section" id="contact">
@@ -638,16 +796,26 @@
 
     <!-- footer -->
     <div class="container">
-        <footer class="footer">       
-            <p class="mb-0">HninEi Phyu</p>
-            <div class="social-links text-right m-auto ml-sm-auto">
-                <a href="https://www.facebook.com/hninei.yuki.10050511" target="_blank" class="link"><i class="ti-facebook"></i></a>
-                <a href="tel:+959797809783" class="link"><i class="ti-headphone-alt"></i></a>
-                <a href="https://line.me/ti/p/vu9oIEwof1" class="link"><i class="ti-comment-alt"></i></a>
-                <a href="mailto:hnineiphyu.se@gmail.com" class="link"><i class="ti-email"></i></a>
-                <a href="https://www.linkedin.com/in/hninei-phyu-3aa5a61b3" target="_blank" class="link"><i class="ti-linkedin"></i></a>
-                <a href="https://www.instagram.com/ken_nebula" target="_blank" class="link"><i class="ti-instagram"></i></a>
-                <a href="https://github.com/hnineiphyu-ken" target="_blank" class="link"><i class="ti-github"></i></a>
+        <footer class="footer">
+            <div class="footer-brand">
+                <p>HninEi Phyu</p>
+                <span class="footer-copy">&copy; 2026 Ken Nebula &middot; Senior Web Developer</span>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#tools">Tools</a>
+            </nav>
+            <div class="social-links">
+                <a href="https://www.facebook.com/hninei.yuki.10050511" target="_blank" rel="noopener" class="link" aria-label="Facebook"><i class="ti-facebook" aria-hidden="true"></i></a>
+                <a href="tel:+959797809783" class="link" aria-label="Phone"><i class="ti-headphone-alt" aria-hidden="true"></i></a>
+                <a href="https://line.me/ti/p/vu9oIEwof1" target="_blank" rel="noopener" class="link" aria-label="LINE"><i class="ti-comment-alt" aria-hidden="true"></i></a>
+                <a href="mailto:hnineiphyu.se@gmail.com" class="link" aria-label="Email"><i class="ti-email" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/hninei-phyu-3aa5a61b3" target="_blank" rel="noopener" class="link" aria-label="LinkedIn"><i class="ti-linkedin" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/ken_nebula" target="_blank" rel="noopener" class="link" aria-label="Instagram"><i class="ti-instagram" aria-hidden="true"></i></a>
+                <a href="https://github.com/hnineiphyu-ken" target="_blank" rel="noopener" class="link" aria-label="GitHub"><i class="ti-github" aria-hidden="true"></i></a>
             </div>
         </footer>
     </div> <!-- end of page footer -->
@@ -678,8 +846,8 @@
 	<script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
 
     <!-- Meyawo js -->
-    <script src="assets/js/meyawo.js?v=20261203-flow-outline"></script>
+    <script src="assets/js/meyawo.js?v=20261203-uat-polish"></script>
 
-    <script src="assets/js/portfolio-motion.js?v=20260909-name-assembly"></script>
+    <script src="assets/js/portfolio-motion.js?v=20261203-tools-grid"></script>
 </body>
 </html>

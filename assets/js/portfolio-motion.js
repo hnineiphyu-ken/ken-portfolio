@@ -58,7 +58,7 @@
     }
 
     // The theme's .navbar .nav-link selector does not match our custom menu.
-    document.querySelectorAll('.custom-navbar a[href^="#"], .hero-actions a[href^="#"], .hero-scroll-cue').forEach(function (link) {
+    document.querySelectorAll('.custom-navbar a[href^="#"], .hero-actions a[href^="#"], .hero-scroll-cue, .footer-nav a[href^="#"]').forEach(function (link) {
         link.addEventListener('click', function (event) {
             if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
             var hash = link.getAttribute('href');
@@ -66,10 +66,15 @@
             if (!target) return;
             event.preventDefault();
 
+            var navbar = document.querySelector('.custom-navbar');
             var menu = document.querySelector('.custom-navbar .nav');
             var toggle = document.getElementById('nav-toggle');
             if (menu) menu.classList.remove('show');
-            if (toggle) toggle.classList.remove('is-active');
+            if (navbar) navbar.classList.remove('is-menu-open');
+            if (toggle) {
+                toggle.classList.remove('is-active');
+                toggle.setAttribute('aria-expanded', 'false');
+            }
 
             // Keep the URL bookmarkable without triggering a second jump.
             if (window.location.hash !== hash) history.pushState(null, '', hash);
@@ -87,8 +92,43 @@
         });
     });
 
+    // Scrollspy navigation: native CSS scroll-target-group when supported, IntersectionObserver fallback otherwise.
+    var navLinks = Array.prototype.slice.call(document.querySelectorAll('.custom-navbar .nav a[href^="#"]'));
+    if (navLinks.length) {
+        if (window.CSS && CSS.supports && CSS.supports('scroll-target-group: auto')) {
+            var syncAriaCurrent = function () {
+                var currentLink = document.querySelector('.custom-navbar .nav a:target-current');
+                navLinks.forEach(function (link) {
+                    link.setAttribute('aria-current', link === currentLink ? 'true' : 'false');
+                });
+            };
+            syncAriaCurrent();
+            document.addEventListener('scrollend', syncAriaCurrent, { passive: true });
+        } else if ('IntersectionObserver' in window) {
+            var trackedIds = navLinks.map(function (link) { return link.getAttribute('href').slice(1); });
+            var spySections = trackedIds
+                .map(function (id) { return document.getElementById(id); })
+                .filter(Boolean);
+            var setActiveSpy = function (id) {
+                navLinks.forEach(function (link) {
+                    var isActive = link.getAttribute('href') === '#' + id;
+                    link.classList.toggle('target-current', isActive);
+                    link.setAttribute('aria-current', isActive ? 'true' : 'false');
+                });
+            };
+            var spyObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        setActiveSpy(entry.target.id);
+                    }
+                });
+            }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+            spySections.forEach(function (sec) { spyObserver.observe(sec); });
+        }
+    }
+
     if (preference.matches || !('IntersectionObserver' in window)) return;
-    var items = document.querySelectorAll('.about, .section-title, #experience article, #projects article, .portfolio-card, #skills .row > div, #education .container > .mb-4, .blog-card');
+    var items = document.querySelectorAll('.about-identity, .bento-card, section:not(#about) .section-title, #experience article, #projects article, .portfolio-card, #skills .skill-group-card, #soft_skills .soft-skills-list, #education .edu-card, .tool-card');
     var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
             if (entry.isIntersecting) {
@@ -96,10 +136,10 @@
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.04, rootMargin: '0px 0px -24px 0px' });
     items.forEach(function (item) {
-        // Never hide something already in view or above the scroll position.
-        if (item.getBoundingClientRect().top < window.innerHeight) return;
+        // Never hide elements already clearly in view or scrolled above the viewport.
+        if (item.getBoundingClientRect().top < window.innerHeight * 0.92) return;
         item.classList.add('reveal-ready');
         observer.observe(item);
     });
