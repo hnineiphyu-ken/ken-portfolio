@@ -397,6 +397,16 @@
     color: #4f4482;
 }
 
+/* Keep all website showcase thumbnails aligned at uniform widescreen card height. */
+.portfolio-refresh .portfolio-card .portfolio-card-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1900 / 864;
+    object-fit: cover;
+    object-position: top center;
+}
+
 @media (max-width: 991.98px) {
     .portfolio-refresh #about .about-bento {
         grid-template-columns: 1fr;
